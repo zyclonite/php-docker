@@ -1,6 +1,7 @@
-FROM dunglas/frankenphp:1.13.6-php8-alpine
+FROM dunglas/frankenphp:1.14.0-php8-alpine
 
 RUN install-php-extensions \
+	mbstring \
 	mongodb \
 	mcrypt \
 	bcmath \
