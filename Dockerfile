@@ -1,4 +1,4 @@
-FROM dunglas/frankenphp:1.14.2-php8-alpine
+FROM dunglas/frankenphp:1.14.3-php8-alpine
 
 ARG MONGODB_VER=2.6.0
 
